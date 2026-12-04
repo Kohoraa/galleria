@@ -32,7 +32,7 @@
 
   function fullUrl(publicId, format) {
     const resize = `w_${targetWidth()},c_limit,q_auto,f_auto`;
-    const watermark = "l_text:Arial_38:kohoraa.netlify.app,co_white,o_80,g_south_east,x_24,y_24";
+    const watermark = "l_text:Arial_38:galleria.kohoraa.fi,co_white,o_80,g_south_east,x_24,y_24";
     return `https://res.cloudinary.com/${CLOUDINARY_CONFIG.cloudName}/image/upload/${resize}/${watermark}/${publicId}.${format}`;
   }
 
@@ -279,7 +279,7 @@
     }
 
     // Jakolinkki /ottelu/<tag> näyttää WhatsAppissa ym. ottelun oman
-    // esikatselukortin (ks. netlify/functions/jaa.js).
+    // esikatselukortin (ks. functions/_lib/jaa.js).
     const actions = document.createElement("div");
     actions.className = "game-actions";
     const shareBtn = document.createElement("button");

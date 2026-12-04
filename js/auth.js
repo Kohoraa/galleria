@@ -1,6 +1,6 @@
 // Näyttää Google-kirjautumispainikkeen ja paljastaa lomakkeen kirjautumisen
 // jälkeen. Tämä on käyttöliittymän mukavuutta varten — oikea tarkistus
-// tapahtuu palvelinpuolella (Netlify-funktiot) jokaisen latauksen yhteydessä,
+// tapahtuu palvelinpuolella (Cloudflare-funktiot) jokaisen latauksen yhteydessä,
 // joten tätä ei voi ohittaa selaimen konsolista.
 
 window.currentIdToken = null;

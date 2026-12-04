@@ -113,7 +113,7 @@
   }
 
   async function getUploadSignature(tag) {
-    const res = await fetch("/.netlify/functions/get-upload-signature", {
+    const res = await fetch("/api/get-upload-signature", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({ idToken: window.currentIdToken, tag })
@@ -143,7 +143,7 @@
   }
 
   async function registerGame(entry) {
-    const res = await fetch("/.netlify/functions/add-game", {
+    const res = await fetch("/api/add-game", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({ idToken: window.currentIdToken, entry })
@@ -244,7 +244,7 @@
         successBox.textContent = `${successCount} kuvaa ladattu ja uusi ottelu lisätty galleriaan automaattisesti.`;
       } else {
         // Varajärjestely: jos games.json-päivitys epäonnistuu (esim. GitHub-tunnukset
-        // puuttuvat Netlifystä), näytä rivi manuaalista lisäystä varten.
+        // puuttuvat Cloudflaresta), näytä rivi manuaalista lisäystä varten.
         snippetText.textContent = JSON.stringify(entry, null, 2) + ",";
         snippetBox.style.display = "block";
         snippetBox.scrollIntoView({ behavior: "smooth", block: "start" });
