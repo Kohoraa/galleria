@@ -14,6 +14,12 @@
   to = "/.netlify/functions/jaa/og-kuva/uusin"
   status = 200
 
+# Tämä tuli Cloudflare muutoksessa
+[[redirects]]
+  from = "/api/*"
+  to = "/.netlify/functions/:splat"
+  status = 200
+  
 [[headers]]
   for = "/*"
   [headers.values]
