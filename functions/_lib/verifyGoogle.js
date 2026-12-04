@@ -12,6 +12,13 @@ export async function verifyGoogleToken(idToken, env) {
     throw new Error("Token puuttuu");
   }
 
+  // trim(): hallintapaneeliin liitettyyn arvoon jää helposti välilyönti
+  // tai rivinvaihto, jolloin vertailu epäonnistuisi.
+  const clientId = (env.GOOGLE_CLIENT_ID || "").trim();
+  if (!clientId) {
+    throw new Error("GOOGLE_CLIENT_ID puuttuu palvelimen asetuksista");
+  }
+
   const res = await fetch(
     `https://oauth2.googleapis.com/tokeninfo?id_token=${encodeURIComponent(idToken)}`
   );
@@ -20,7 +27,7 @@ export async function verifyGoogleToken(idToken, env) {
   }
   const data = await res.json();
 
-  if (data.aud !== env.GOOGLE_CLIENT_ID) {
+  if (data.aud !== clientId) {
     throw new Error("Token ei ole tälle sovellukselle");
   }
 
