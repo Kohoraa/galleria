@@ -20,8 +20,8 @@
 <meta property="og:locale" content="fi_FI" />
 <meta property="og:title" content="Yhteydenotto – Kohoraa" />
 <meta property="og:description" content="Ota yhteyttä Kohoraan kuvien tai sivuston tiimoilta." />
-<meta property="og:url" content="https://kohoraa.netlify.app/yhteydenotto.html" />
-<meta property="og:image" content="https://kohoraa.netlify.app/assets/logo.png" />
+<meta property="og:url" content="https://galleria.kohoraa.fi/yhteydenotto.html" />
+<meta property="og:image" content="https://galleria.kohoraa.fi/assets/logo.png" />
 <meta name="twitter:card" content="summary" />
 <!-- Cloudflare Web Analytics -->
 <script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6d0e22a68e2b4be1bbe468d6cb88c8cf"}'></script>
@@ -50,11 +50,9 @@
 
 <main class="upload-main">
 
-  <form name="yhteydenotto" method="POST" data-netlify="true" netlify-honeypot="bot-field" id="contact-form">
-    <input type="hidden" name="form-name" value="yhteydenotto" />
-    <p style="display:none">
-      <label>Älä täytä tätä kenttää: <input name="bot-field" /></label>
-    </p>
+  <form name="yhteydenotto" method="POST" id="contact-form">
+    <!-- Roskapostiansa (Web3Forms botcheck): ihminen ei näe eikä rastita tätä -->
+    <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off" />
 
     <div class="field-group">
       <label for="contact-name">Nimi</label>
