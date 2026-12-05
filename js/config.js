@@ -17,17 +17,14 @@ const GOOGLE_CONFIG = {
 // Access key luodaan osoitteessa web3forms.com (syötä sähköpostiosoite, johon
 // viestit halutaan). Avain on tarkoitettu julkiseksi, se ei ole salaisuus.
 const WEB3FORMS_CONFIG = {
-  accessKey: "VAIHDA_TAHAN_WEB3FORMS_AVAIN"
+  accessKey: "f41c8ca2-4c96-4a78-b5ba-78e74834aaf2"
 };
 
 // Vapaaehtoinen tuki joukkueelle (ei pakollinen, mainitaan hillitysti)
 const MOBILEPAY_CONFIG = {
   teamName: "Fortuna U18",
   recipientName: "Fortuna ry",
-  code: "VAIHDA_TAHAN_MOBILEPAY_KOODI"
-  // MobilePay pois käytöstä toistaiseksi (selvitetään rahankeräyslupa-asiaa Fortuna ry:n kanssa).
-  // Oikea koodi talteen tänne, ei tarvitse etsiä myöhemmin — vaihda ylläolevaan code-riviin kun asia on selvä:
-  // code: "1502AQ"
+  code: "1502AQ"
 };
 
 // Sallitut sähköpostit ja Cloudinary/GitHub-salaisuudet asetetaan
