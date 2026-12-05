@@ -338,7 +338,29 @@
     const grid = document.createElement("div");
     grid.className = "grid";
 
+    // MobilePay-kortti yhtenä "kuvana" ruudukon keskelle (kaikki lajit).
+    // Ei kuulu lightboxin kuvalistaan, joten selaus ja kuvanumerot pysyvät ennallaan.
+    const mobilepayOn =
+      typeof MOBILEPAY_CONFIG !== "undefined" &&
+      !MOBILEPAY_CONFIG.code.startsWith("VAIHDA");
+    const mpIndex = resources.length >= 4 ? Math.floor(resources.length / 2) : resources.length;
+
+    function appendMobilepayCard() {
+      const card = document.createElement("div");
+      card.className = "thumb mobilepay-thumb";
+      const lead = document.createElement("p");
+      lead.textContent = `Piditkö kuvista? Voit halutessasi tukea ${MOBILEPAY_CONFIG.teamName} -joukkuetta MobilePaylla`;
+      const code = document.createElement("span");
+      code.className = "mp-code";
+      code.textContent = MOBILEPAY_CONFIG.code;
+      const recipient = document.createElement("p");
+      recipient.textContent = `(vastaanottaja ${MOBILEPAY_CONFIG.recipientName})`;
+      card.append(lead, code, recipient);
+      grid.appendChild(card);
+    }
+
     resources.forEach((r, i) => {
+      if (mobilepayOn && i === mpIndex) appendMobilepayCard();
       const thumb = document.createElement("div");
       thumb.className = "thumb";
       const img = document.createElement("img");
@@ -349,6 +371,7 @@
       thumb.addEventListener("click", () => openLightbox(resources, i, game));
       grid.appendChild(thumb);
     });
+    if (mobilepayOn && mpIndex === resources.length) appendMobilepayCard();
 
     section.appendChild(grid);
     gamesContainer.appendChild(section);
