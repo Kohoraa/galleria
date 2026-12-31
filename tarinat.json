@@ -7,6 +7,7 @@
     "ingressi": "Syksyn 2026 räpsyt kenttien laidalta Wrapped-muodossa: mitä galleriassa tapahtui ja mitä lukujen taakse jäi. Alkuperäinen Kohoraa Wrapped [Instagram-kela](https://www.instagram.com/kohoraa/reel/DhNbns5BAYK/) oli tehty todella nopeaksi - tässä sama hitaasti ja pitemmin selityksin.",
     "julkaistu": "2026-12-31",
     "paivitetty": "",
+    "listakuva": "assets/tarinat/wrapped-2026/lista.webp",
     "linkki": {
       "teksti": "Katso reel Instagramissa",
       "osoite": "https://www.instagram.com/kohoraa/reel/DhNbns5BAYK/"
@@ -124,7 +125,8 @@
         "kuva": "assets/tarinat/vibekoodaus/logon-vaiheet.webp",
         "alt": "Logon neljä vaihetta: käsin piirretty punavalkoinen koho aallokossa, kaksi epäonnistunutta keltaista versiota ja valmis pyöreä logo."
       }
-    }
+    },
+    "listakuva": "assets/tarinat/vibekoodaus/lista.webp"
   },
   {
     "tag": "kalusto",

@@ -304,6 +304,7 @@ tekstiä ei näy sivustolla, paitsi jos sen `tyyppi` on `kollaasi`.
   silti luettavissa GitHubissa.
 - `paivitetty` vaihdetaan käsin. Se näytetään, jos se on
   julkaisupäivää myöhempi.
+- `listakuva` on tarinan kuva Tarinat-sivulla, mieluiten 16:10.
 - `linkki` tekee painikkeen otsikon alle, jos `osoite` on täytetty.
 - `layout` on `lehtijuttu` (yksi pitkä teksti) tai `kuvatarina` (kuva ja
   teksti luvuittain).

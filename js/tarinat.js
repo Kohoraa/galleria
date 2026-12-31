@@ -226,17 +226,17 @@
       kohde.innerHTML = '<p class="empty-state">Ensimmäiset tarinat ilmestyvät pian.</p>';
       return;
     }
-    const osoite = (t) => `tarina.html?tarina=${encodeURIComponent(t.tag)}`;
-    const kuva = (t, w) => t.kansi ? `<img src="${esc(kuvaUrl(t.kansi.kuva, w))}" alt="" />` : "";
-    const [n, ...muut] = tarinat;
-    kohde.innerHTML = `
-      <a class="nosto${n.kansi ? "" : " ilman-kuvaa"}" href="${osoite(n)}">${kuva(n, 800)}
-        <div><p>${luonnosMerkki(n)}${esc(n.aihe)}</p><h2>${esc(n.otsikko)}</h2>
-        ${n.ingressi ? `<p class="nosto-ingressi">${esc(n.ingressi.replace(/\[([^\]]+)\]\([^)]+\)/g, "$1"))}</p>` : ""}
-        <p>${n.julkaistu ? pvm(n.julkaistu) + " · " : ""}${lukuaika(n)}</p></div></a>
-      <div class="muut">${muut.map((t) => `<a href="${osoite(t)}">${kuva(t, 700)}
-        <p class="aihe">${esc(t.aihe)}</p><h3>${esc(t.otsikko)}</h3>
-        <p>${luonnosMerkki(t)}${t.julkaistu ? pvm(t.julkaistu) + " · " : ""}${lukuaika(t)}</p></a>`).join("")}</div>`;
+    kohde.innerHTML = `<div class="tarinakortit">${tarinat.map((t) => {
+      const kuva = t.listakuva || (t.kansi && t.kansi.kuva);
+      const ingressi = (t.ingressi || "").replace(/\[([^\]]+)\]\([^)]+\)/g, "$1");
+      return `<a class="tarinakortti" href="tarina.html?tarina=${encodeURIComponent(t.tag)}">
+        ${kuva ? `<img src="${esc(kuvaUrl(kuva, 1000))}" alt="" width="1200" height="750" />` : ""}
+        <p class="aihe">${esc(t.aihe)}</p>
+        <h2>${esc(t.otsikko)}</h2>
+        ${ingressi ? `<p class="kortin-ingressi">${esc(ingressi)}</p>` : ""}
+        <p class="kortin-tiedot">${luonnosMerkki(t)}${t.julkaistu ? pvm(t.julkaistu) + " · " : ""}${lukuaika(t)}</p>
+      </a>`;
+    }).join("")}</div>`;
   }
 
   function naytaTarina(tarinat, kohde) {
