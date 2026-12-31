@@ -39,6 +39,7 @@
   function rivi(s) {
     return esc(s)
       .replace(/\[([^\]]+)\]\((https:\/\/[^\s)]+)\)/g, '<a href="$2">$1</a>')
+      .replace(/`([^`]+)`/g, "<code>$1</code>")
       .replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>")
       .replace(/\*(.+?)\*/g, "<em>$1</em>");
   }
@@ -106,7 +107,7 @@
       ? `<a class="btn-solid" href="${esc(l.osoite)}" target="_blank" rel="noopener">${esc(l.teksti)}</a>` : "";
     return `<p class="aihe">${esc(t.aihe)}</p>
       <h1>${esc(t.otsikko)}</h1>
-      ${t.ingressi ? `<p class="ingressi">${esc(t.ingressi)}</p>` : ""}
+      ${t.ingressi ? `<p class="ingressi">${rivi(t.ingressi)}</p>` : ""}
       <p class="tiedot">${luonnosMerkki(t)}Risto · ${paiva(t)}${paivitetty} · ${lukuaika(t)}</p>
       ${linkki}`;
   }
@@ -149,7 +150,7 @@
             ${kortti(l, i + 1)}
             <div>
               <h2>${esc(l.otsikko)}</h2>
-              <div class="teksti${i === ensimmainen ? " alku" : ""}">${kappaleet(l.teksti, t.kuvat) || (ESIKATSELU ? PUUTTUU : "")}</div>
+              <div class="teksti${i === ensimmainen ? " alku" : ""}">${kappaleet(l.teksti, t.kuvat) || (ESIKATSELU && !kollaasi ? PUUTTUU : "")}</div>
               ${kollaasi ? "" : `<button class="ankkuri" data-id="${esc(l.id)}">Kopioi linkki tähän lukuun</button>`}
             </div>
           </section>`;
@@ -231,7 +232,7 @@
     kohde.innerHTML = `
       <a class="nosto${n.kansi ? "" : " ilman-kuvaa"}" href="${osoite(n)}">${kuva(n, 800)}
         <div><p>${luonnosMerkki(n)}${esc(n.aihe)}</p><h2>${esc(n.otsikko)}</h2>
-        ${n.ingressi ? `<p class="nosto-ingressi">${esc(n.ingressi)}</p>` : ""}
+        ${n.ingressi ? `<p class="nosto-ingressi">${esc(n.ingressi.replace(/\[([^\]]+)\]\([^)]+\)/g, "$1"))}</p>` : ""}
         <p>${n.julkaistu ? pvm(n.julkaistu) + " · " : ""}${lukuaika(n)}</p></div></a>
       <div class="muut">${muut.map((t) => `<a href="${osoite(t)}">${kuva(t, 700)}
         <p class="aihe">${esc(t.aihe)}</p><h3>${esc(t.otsikko)}</h3>

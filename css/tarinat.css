@@ -108,6 +108,8 @@ figcaption { margin-top: 0.6rem; font: 0.88rem/1.4 var(--font-body); color: var(
 .puhe p { margin: 0 0 0.85em; }
 .puhe p:last-child { margin-bottom: 0; }
 .puhe .puhuja { margin-bottom: 0.35rem; color: var(--yellow); font-family: var(--font-display); font-weight: 700; font-size: 1.35rem; line-height: 1; }
+.teksti code { font: 0.86em var(--font-mono); overflow-wrap: anywhere; }
+.teksti a, .ingressi a { color: var(--yellow); text-underline-offset: 3px; overflow-wrap: anywhere; }
 .teksti ul, .teksti ol { margin: 0 0 1.15em; padding-left: 1.3em; }
 .teksti li { margin-bottom: 0.45em; }
 .teksti li::marker { color: var(--yellow); }
@@ -128,8 +130,8 @@ figcaption { margin-top: 0.6rem; font: 0.88rem/1.4 var(--font-body); color: var(
   .avaus { grid-template-columns: minmax(0, 1fr); gap: 2rem; padding: 2rem 1.25rem; }
   .luku, .luku.kollaasi { grid-template-columns: minmax(0, 1fr); gap: 1.75rem; padding: 2.75rem 1.25rem; }
   .luku .kortti { position: static; }
-  /* Korteissa on ylä- ja alareunassa tyhjää Instagramia varten: rajataan 4:5 */
-  .kortti img { aspect-ratio: 4 / 5; object-position: 50% 29%; }
+  /* Korteissa on ylä- ja alareunassa tyhjää Instagramia varten: rajataan 3:4 */
+  .kortti img { aspect-ratio: 3 / 4; object-position: 50% 31%; }
   .teksti { font-size: 1.12rem; }
   .nosto { grid-template-columns: minmax(0, 1fr); }
   .nosto div { padding: 1.5rem 1.25rem; }
