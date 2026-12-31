@@ -230,7 +230,8 @@ upload.html         Lataussivu (Google-kirjautumisen takana) + ylläpitotyökalu
 yhteydenotto.html   Yhteydenottolomake, osaa yhdistää viestin tiettyyn otteluun
 tarinat.html        Tarinat — juttujen listaus
 tarina.html         Yhden tarinan lukusivu (tarina.html?tarina=<tag>)
-tarinat.json        Tarinoiden tekstit ja tiedot
+tarinat.json        Tarinoiden otsikot, päivämäärät ja kuvat
+tekstit/            Tarinoiden tekstit, yksi .md-tiedosto per tarina
 games.json          Ottelurekisteri — "tietokanta" ilman erillistä tietokantaa
 manifest.json       Kotivalikkokuvake ja nimi (iOS/Android)
 
@@ -264,30 +265,51 @@ koska ohjaukset kutsuvat sitä nimellä.
 
 ## Tarinat
 
-Tarinat luetaan tiedostosta `tarinat.json`. Sivut eivät vaadi muutoksia,
-kun lisäät uuden tarinan.
+Tarinan teksti on tiedostossa `tekstit/<tag>.md` ja muut tiedot
+(otsikko, päivämäärät, kuvat) tiedostossa `tarinat.json`.
+
+### Tekstin muokkaaminen
+
+Avaa tiedosto GitHubissa, paina kynäkuvaketta, muokkaa ja tallenna.
+Muutos näkyy sivustolla noin minuutissa. Tyhjä rivi erottaa kappaleet.
+
+```
+## Väliotsikko
+
+Tavallinen kappale, jossa on **lihavointia** ja *kursiivia*.
+
+> Nostolause
+
+- Luettelon kohta
+- Toinen kohta
+
+Claude: Kommentti, joka näkyy puhekuplassa.
+
+![Kuvateksti](laukku)
+```
+
+Linkki kirjoitetaan `[näin](https://galleria.kohoraa.fi)`. Kuvan nimi
+(yllä `laukku`) viittaa tarinan `kuvat`-kohtaan tiedostossa `tarinat.json`.
+
+Kuvatarinassa (esim. Wrapped) teksti kirjoitetaan luvun otsikon alle.
+Otsikon pitää olla sama kuin `tarinat.json`-tiedostossa. Luku ilman
+tekstiä ei näy sivustolla, paitsi jos sen `tyyppi` on `kollaasi`.
+
+### tarinat.json
 
 - `tag` on tarinan osoite. Älä muuta sitä julkaisun jälkeen.
 - `julkaistu` tyhjänä tarkoittaa luonnosta. Luonnos näkyy vain branchin
   esikatseluosoitteessa. Kun kenttään lisätään päivä (`"2027-01-15"`),
   tarina tulee sivustolle. Repo on julkinen, joten luonnoksen teksti on
   silti luettavissa GitHubissa.
-- `paivitetty` näytetään, jos se on julkaisupäivää myöhempi.
+- `paivitetty` vaihdetaan käsin. Se näytetään, jos se on
+  julkaisupäivää myöhempi.
 - `linkki` tekee painikkeen otsikon alle, jos `osoite` on täytetty.
 - `layout` on `lehtijuttu` (yksi pitkä teksti) tai `kuvatarina` (kuva ja
-  teksti luvuittain). Luku ilman tekstiä ei näy sivustolla, paitsi jos sen
-  `tyyppi` on `kollaasi`.
-
-`teksti` on lista kappaleita:
+  teksti luvuittain).
+- `kuvat` luettelee tekstissä käytetyt kuvat:
 
 ```json
-"teksti": [
-  "Tavallinen kappale, jossa on **lihavointia** ja *kursiivia*.",
-  "## Väliotsikko",
-  "> Nostolause",
-  "![Kuvateksti](laukku)",
-  "Linkki kirjoitetaan [näin](https://galleria.kohoraa.fi)."
-],
 "kuvat": {
   "laukku": { "kuva": { "public_id": "abc123", "format": "jpg" }, "alt": "Kameralaukku" }
 }

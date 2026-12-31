@@ -20,109 +20,94 @@
         "id": "kavijat",
         "otsikko": "Kävijät",
         "kuva": "assets/tarinat/wrapped-2026/kavijat.webp",
-        "alt": "Galleriaan saavuttiin 669 kertaa ja sivuja selattiin 1 175 kertaa.",
-        "teksti": []
+        "alt": "Galleriaan saavuttiin 669 kertaa ja sivuja selattiin 1 175 kertaa."
       },
       {
         "id": "kuvat",
         "otsikko": "Kuvat",
         "kuva": "assets/tarinat/wrapped-2026/kuvat.webp",
-        "alt": "Galleriaan julkaistiin 803 kuvaa 17 ottelusta ja yhdestä treenistä. Kolme lajia, yhdeksän kenttää ja hallia.",
-        "teksti": []
+        "alt": "Galleriaan julkaistiin 803 kuvaa 17 ottelusta ja yhdestä treenistä. Kolme lajia, yhdeksän kenttää ja hallia."
       },
       {
         "id": "jaakiekko",
         "otsikko": "Jääkiekko",
         "tyyppi": "kollaasi",
         "kuva": "assets/tarinat/wrapped-2026/jaakiekko.webp",
-        "alt": "Jääkiekkokollaasi: 334 kuvaa, 9 galleriaa.",
-        "teksti": []
+        "alt": "Jääkiekkokollaasi: 334 kuvaa, 9 galleriaa."
       },
       {
         "id": "data",
         "otsikko": "Data",
         "kuva": "assets/tarinat/wrapped-2026/data.webp",
-        "alt": "Galleria toimitti ruuduillenne 6,3 Gt kuvia. Yli 200 000 kuvaa latautui, keskimäärin vain 32 kt kappale.",
-        "teksti": []
+        "alt": "Galleria toimitti ruuduillenne 6,3 Gt kuvia. Yli 200 000 kuvaa latautui, keskimäärin vain 32 kt kappale."
       },
       {
         "id": "katsotuin-galleria",
         "otsikko": "Katsotuin galleria",
         "kuva": "assets/tarinat/wrapped-2026/katsotuin-galleria.webp",
-        "alt": "Vuoden katsotuin galleria: OrPo/Oriveden lukio – LPK/OS 24.10., 57 kuvaa avattu.",
-        "teksti": []
+        "alt": "Vuoden katsotuin galleria: OrPo/Oriveden lukio – LPK/OS 24.10., 57 kuvaa avattu."
       },
       {
         "id": "lajien-kisa",
         "otsikko": "Lajien kisa",
         "kuva": "assets/tarinat/wrapped-2026/lajien-kisa.webp",
-        "alt": "Suosio ottelua kohden: lentopallo 100, jääkiekko 27, jalkapallo 15.",
-        "teksti": []
+        "alt": "Suosio ottelua kohden: lentopallo 100, jääkiekko 27, jalkapallo 15."
       },
       {
         "id": "jalkapallo",
         "otsikko": "Jalkapallo",
         "tyyppi": "kollaasi",
         "kuva": "assets/tarinat/wrapped-2026/jalkapallo.webp",
-        "alt": "Jalkapallokollaasi: 265 kuvaa, 7 ottelua.",
-        "teksti": []
+        "alt": "Jalkapallokollaasi: 265 kuvaa, 7 ottelua."
       },
       {
         "id": "suosituin-paiva",
         "otsikko": "Suosituin päivä",
         "kuva": "assets/tarinat/wrapped-2026/suosituin-paiva.webp",
-        "alt": "Syksyn suosituin päivä oli 20.12., 159 käyntiä. Syyllinen: Rantaperkiön Isku – Jankko (19.12.).",
-        "teksti": []
+        "alt": "Syksyn suosituin päivä oli 20.12., 159 käyntiä. Syyllinen: Rantaperkiön Isku – Jankko (19.12.)."
       },
       {
         "id": "milloin-katsotte",
         "otsikko": "Milloin katsotte",
         "kuva": "assets/tarinat/wrapped-2026/milloin-katsotte.webp",
-        "alt": "93 % käynneistä tehtiin puhelimella. Suosituin kellonaika oli klo 21.",
-        "teksti": []
+        "alt": "93 % käynneistä tehtiin puhelimella. Suosituin kellonaika oli klo 21."
       },
       {
         "id": "tahti",
         "otsikko": "Tahti ja yökyöpelit",
         "kuva": "assets/tarinat/wrapped-2026/tahti.webp",
-        "alt": "Kuvat julki samana iltana 13 ottelusta 17:stä. 59 käyntiä keskiyön ja klo 3 välillä.",
-        "teksti": []
+        "alt": "Kuvat julki samana iltana 13 ottelusta 17:stä. 59 käyntiä keskiyön ja klo 3 välillä."
       },
       {
         "id": "robotit",
         "otsikko": "Robotit ja tekoäly",
         "kuva": "assets/tarinat/wrapped-2026/robotit.webp",
-        "alt": "Noin 87 % palvelimen sivulatauksista oli robotteja ja hakukoneita. Sivusto on vibekoodattu Clauden kanssa.",
-        "teksti": []
+        "alt": "Noin 87 % palvelimen sivulatauksista oli robotteja ja hakukoneita. Sivusto on vibekoodattu Clauden kanssa."
       },
       {
         "id": "mista-tulitte",
         "otsikko": "Mistä tulitte",
         "kuva": "assets/tarinat/wrapped-2026/mista-tulitte.webp",
-        "alt": "62 % tuli suoraan jaetusta linkistä, 27 % Instagramista, 8 % Facebookista ja 2 % Googlesta.",
-        "teksti": []
+        "alt": "62 % tuli suoraan jaetusta linkistä, 27 % Instagramista, 8 % Facebookista ja 2 % Googlesta."
       },
       {
         "id": "lentopallo",
         "otsikko": "Lentopallo",
         "tyyppi": "kollaasi",
         "kuva": "assets/tarinat/wrapped-2026/lentopallo.webp",
-        "alt": "Lentopallokollaasi: 204 kuvaa, 2 ottelua.",
-        "teksti": []
+        "alt": "Lentopallokollaasi: 204 kuvaa, 2 ottelua."
       },
       {
         "id": "kulissien-takana",
         "otsikko": "Kulissien takana",
         "kuva": "assets/tarinat/wrapped-2026/kulissien-takana.webp",
-        "alt": "39 455 otosta kamerassa, joista 1/49 pääsi galleriaan. 2 669 minuuttia kuvankäsittelyä.",
-        "teksti": []
+        "alt": "39 455 otosta kamerassa, joista 1/49 pääsi galleriaan. 2 669 minuuttia kuvankäsittelyä."
       },
       {
         "id": "kiitos",
         "otsikko": "Kiitos",
         "kuva": "assets/tarinat/wrapped-2026/kiitos.webp",
-        "alt": "Kiitos, kun katsoitte! Nähdään kenttien laidalla 2027.",
-        "teksti": []
+        "alt": "Kiitos, kun katsoitte! Nähdään kenttien laidalla 2027."
       }
     ]
   },
@@ -134,28 +119,6 @@
     "ingressi": "Halusin kuvilleni paikan, joka on oman näköinen. Tein sen tekoälyn kanssa, ja vaikein osuus oli se, jonka piti olla helpoin.",
     "julkaistu": "",
     "paivitetty": "",
-    "teksti": [
-      "Kuukausimaksu ja vähän jäykkä ulkoasu. Siinä syyt, miksi aloin miettiä vaihtoehtoa aiemmin käyttämälleni kuvat.fi-palvelulle. Pelkkä Instagram olisi ollut helppo ratkaisu, mutta sinne ei mahdu tarinoita.",
-      "Elokuun lopussa kysyin Claudelta, pitäisikö ottaa jokin valmis palvelu vai tehdä sivusto itse. Vastasin sitten omaan kysymykseeni: ”Vois kyllä treenata vibekoodausta.”",
-      "Vibekoodaus tarkoittaa, että kerron tavallisella suomella, mitä haluan, ja tekoäly kirjoittaa koodin. Minä kokeilen, kommentoin ja vien muutokset GitHubiin. Samalla oppii käyttämään molempia, ja pidän sitä kokemusta vähintään yhtä arvokkaana kuin valmista sivustoa.",
-      "## Sata muutosta kahdessa päivässä",
-      "Ensimmäinen versio oli GitHubissa 26. elokuuta. Kirjautuminen kaatui saman tien Googlen virheilmoitukseen. Kun se saatiin kuntoon, vauhti kasvoi: elokuun 28. ja 29. päivänä tallensin sata muutosta. Syntyivät etusivu, yhteydenottolomake, vesileimat ja kuvien selaus.",
-      "Arvioin alussa, että kuvaan kaudessa kymmenen peliä ja julkaisen kustakin 10–30 kuvaa. Pelkästään syksyn aikana galleriaan kertyi 17 ottelua ja 803 kuvaa.",
-      "## Koho aallokossa",
-      "Luulisi, että hankalinta olisi kirjautuminen, tietoturva tai kuvien käsittely. Ei ollut. Hankalinta oli logo.",
-      "Logossa on ongenkoho aallokossa, ja se tulee nimestäni. Sukunimeni on Koho, ja kun perään laittaa etunimieni alkukirjaimet R, A ja A, saadaan Kohoraa.",
-      "Lähtökohtana oli käsin piirretty luonnos: soikio, tikku ja aaltoviiva. Yksinkertaisempaa kuviota on vaikea keksiä, ja silti sen hiominen tekoälyn kanssa oli todella turhauttavaa. Pyysin kääntämään aaltoa, ja aalto lakkasi olemasta aalto. Osa korjauksista oli ihan päättömiä.",
-      "![Luonnoksesta logoksi. Kaksi keskimmäistä vaihetta on piirretty jälkikäteen uudelleen alkuperäisellä koodilla.](logo)",
-      "Valmista tuli lopulta kierros kierrokselta: paksumpi viiva, loivempi kulma, aalto hiukan ylemmäs. Kun palaset viimein osuivat kohdalleen, kirjoitin Claudelle:",
-      "> ”No nyt sopii!!! Olipa se haaste!”",
-      "## Tekoälyn puheenvuoro",
-      "*Claude kommentoi:* Syytös on aiheellinen. Piirsin logon koodina, siis koordinaatteina ja kulmina. Risto näki yhdellä silmäyksellä, että aalto oli väärin. Minä jouduin päättelemään saman numeroista, ja välillä päättelin pieleen. Kirjautumisen voi testata: se joko toimii tai ei. Hyvän näköiselle aallolle ei ole samanlaista testiä.",
-      "## Muutto omaan osoitteeseen",
-      "Kuukausimaksua pakoon lähtiessäni päädyin ensin maksamaan toista. Sivuston julkaisualusta Netlify maksoi yhdeksän dollaria kuussa. Joulukuussa sivusto muutti Cloudflareen, maksu jäi pois ja galleria sai oman osoitteen, galleria.kohoraa.fi.",
-      "## Mitä seuraavaksi",
-      "Haluan, että sivusto ja Instagram toimivat näppärästi yhdessä. Se on vielä vähän työn alla. Tämän tarinaosion myötä käyttöön tulivat linkit, jotka vievät suoraan oikeaan kohtaan sivua, ja niistä on apua julkaisujen teossa. Seuraavaksi pitäisi keksiä, miten galleriaan jo ladatuista kuvista voisi valita useamman ja tehdä niistä suoraan monikuvaisen Instagram-julkaisun.",
-      "Jos mietit samaa itse: oman näköisen sivuston rakentaminen ei ole tekoälyn kanssa kummoinenkaan tehtävä. Suosittelen, jos pelkkä Instagram ei tarjoa riittävän laveaa alustaa. Logon kanssa kannattaa varata aikaa."
-    ],
     "kuvat": {
       "logo": {
         "kuva": "assets/tarinat/vibekoodaus/logon-vaiheet.webp",
@@ -170,7 +133,6 @@
     "otsikko": "Mitä kameralaukussa on",
     "ingressi": "",
     "julkaistu": "",
-    "paivitetty": "",
-    "teksti": []
+    "paivitetty": ""
   }
 ]

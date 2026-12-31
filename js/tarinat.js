@@ -1,5 +1,6 @@
 // Tarinat: listaus (tarinat.html) ja lukusivu (tarina.html?tarina=<tag>).
-// Kaikki sisältö tulee tiedostosta tarinat.json, ks. README.
+// Otsikot, päivämäärät ja kuvat tulevat tiedostosta tarinat.json ja tekstit
+// tiedostoista tekstit/<tag>.md, ks. README.
 //
 // Tarina on luonnos niin kauan kuin sen "julkaistu" on tyhjä. Luonnokset ja
 // keskeneräiset luvut näkyvät vain branchin esikatseluosoitteessa
@@ -28,9 +29,13 @@
   }
 
   // ---------- Tekstin muotoilu ----------
-  // Teksti on lista kappaleita. Kappaleen alku määrää tyypin:
-  //   "> "  nostolause     "## "  väliotsikko     "![kuvateksti](nimi)"  kuva
+  // Teksti on tavallista tekstiä, jossa tyhjä rivi erottaa kappaleet.
+  // Kappaleen alku määrää tyypin:
+  //   "## " väliotsikko   "> " nostolause   "- " luettelo   "1. " numeroitu lista
+  //   "![kuvateksti](nimi)" kuva   "Claude: " puhekupla
   // Kappaleen sisällä toimivat **lihavointi**, *kursivointi* ja [linkki](https://...).
+  const PUHUJAT = ["Claude"];
+
   function rivi(s) {
     return esc(s)
       .replace(/\[([^\]]+)\]\((https:\/\/[^\s)]+)\)/g, '<a href="$2">$1</a>')
@@ -38,11 +43,39 @@
       .replace(/\*(.+?)\*/g, "<em>$1</em>");
   }
 
-  const lista = (t) =>
-    (Array.isArray(t) ? t : String(t || "").split(/\n\s*\n/)).map((k) => k.trim()).filter(Boolean);
+  // Teksti kappaleiksi. Peräkkäiset saman puhujan kappaleet tulevat samaan kuplaan.
+  function lista(teksti) {
+    const tulos = [];
+    String(teksti || "").replace(/\r/g, "").split(/\n[ \t]*\n/).map((k) => k.trim()).filter(Boolean).forEach((k) => {
+      const puhuja = PUHUJAT.find((p) => k.startsWith(`${p}:`));
+      const edellinen = tulos[tulos.length - 1];
+      if (!puhuja) tulos.push(k);
+      else {
+        const sanat = k.slice(puhuja.length + 1).trim();
+        if (edellinen && edellinen.puhuja === puhuja) edellinen.teksti += `\n\n${sanat}`;
+        else tulos.push({ puhuja, teksti: sanat });
+      }
+    });
+    return tulos;
+  }
+
+  // Kuvatarinan teksti jaetaan luvuille "## Otsikko" -rivien mukaan.
+  function jaaLuvuille(t, teksti) {
+    const osat = {};
+    String(teksti || "").replace(/\r/g, "").split(/^## +/m).slice(1).forEach((osa) => {
+      const [otsikko, ...loput] = osa.split("\n");
+      osat[otsikko.trim().toLowerCase()] = loput.join("\n");
+    });
+    t.luvut.forEach((l) => { l.teksti = osat[l.otsikko.toLowerCase()] || ""; });
+  }
 
   function kappaleet(teksti, kuvat) {
     return lista(teksti).map((k) => {
+      if (k.puhuja) {
+        return `<aside class="puhe"><p class="puhuja">${esc(k.puhuja)}</p>${kappaleet(k.teksti, kuvat)}</aside>`;
+      }
+      if (/^- /.test(k)) return `<ul>${k.split(/\n(?=- )/).map((r) => `<li>${rivi(r.replace(/^- /, ""))}</li>`).join("")}</ul>`;
+      if (/^1\. /.test(k)) return `<ol>${k.split(/\n(?=\d+\. )/).map((r) => `<li>${rivi(r.replace(/^\d+\. /, ""))}</li>`).join("")}</ol>`;
       if (k.startsWith("> ")) return `<blockquote>${rivi(k.slice(2))}</blockquote>`;
       if (k.startsWith("## ")) return `<h2>${rivi(k.slice(3))}</h2>`;
       const m = k.match(/^!\[(.*)\]\((.+)\)$/);
@@ -56,7 +89,8 @@
     }).join("");
   }
 
-  const tekstit = (t) => [...lista(t.teksti), ...(t.luvut || []).flatMap((l) => lista(l.teksti))];
+  const tekstit = (t) => [...lista(t.teksti), ...(t.luvut || []).flatMap((l) => lista(l.teksti))]
+    .flatMap((k) => (k.puhuja ? lista(k.teksti) : [k]));
   function lukuaika(t) {
     const sanoja = tekstit(t).filter((k) => !k.startsWith("![")).join(" ").split(/\s+/).filter(Boolean).length;
     return `Lukuaika ${Math.max(1, Math.round(sanoja / 200))} min`;
@@ -218,6 +252,19 @@
     if (luku) luku.scrollIntoView({ behavior: "instant" });
   }
 
+  // Cloudflare palauttaa puuttuvan tiedoston tilalla etusivun, joten HTML hylätään.
+  async function haeTeksti(t) {
+    try {
+      const res = await fetch(`tekstit/${encodeURIComponent(t.tag)}.md`, { cache: "no-cache" });
+      const teksti = res.ok ? await res.text() : "";
+      if (/^\s*<!doctype/i.test(teksti)) throw new Error(`tekstit/${t.tag}.md puuttuu`);
+      if (t.luvut) jaaLuvuille(t, teksti);
+      else t.teksti = teksti;
+    } catch (err) {
+      console.error(err);
+    }
+  }
+
   async function aloita() {
     const kohde = $("tarinat-lista") || $("tarina");
     try {
@@ -228,6 +275,10 @@
       const tarinat = kaikki
         .filter((t) => ESIKATSELU || t.julkaistu)
         .sort((a, b) => (b.julkaistu || "").localeCompare(a.julkaistu || ""));
+      const avattu = new URLSearchParams(location.search).get("tarina");
+      await Promise.all(
+        tarinat.filter((t) => kohde.id !== "tarina" || t.tag === avattu).map(haeTeksti)
+      );
       (kohde.id === "tarina" ? naytaTarina : naytaLista)(tarinat, kohde);
     } catch (err) {
       console.error(err);
