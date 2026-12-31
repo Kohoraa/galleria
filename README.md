@@ -228,15 +228,20 @@ ottelut.html        Galleria — kaikki ottelut, lajisuodatus, lightbox, jakonap
 lataa.html          Ottelukohtainen latausminisivu (pikkukuvat + latauslinkit)
 upload.html         Lataussivu (Google-kirjautumisen takana) + ylläpitotyökalut
 yhteydenotto.html   Yhteydenottolomake, osaa yhdistää viestin tiettyyn otteluun
+tarinat.html        Tarinat — juttujen listaus
+tarina.html         Yhden tarinan lukusivu (tarina.html?tarina=<tag>)
+tarinat.json        Tarinoiden tekstit ja tiedot
 games.json          Ottelurekisteri — "tietokanta" ilman erillistä tietokantaa
 manifest.json       Kotivalikkokuvake ja nimi (iOS/Android)
 
 css/style.css   Koko ulkoasu
+css/tarinat.css Tarinat-osion lisätyylit
 
 js/config.js          Julkiset asetukset (ei salaisuuksia)
 js/auth.js            Google-kirjautumisen käyttöliittymä
 js/gallery.js         Galleria, lajisuodatus, lightbox, vesileima, pyyhkäisytuki, jakonappi
 js/home.js            Etusivun tuoreimmat-ottelut-korttinäkymä
+js/tarinat.js         Tarinoiden listaus ja lukusivu
 js/upload.js          Kuvien lataus, kansikuvan valinta + ottelun rekisteröinti
 js/contact.js         Yhteydenottolomakkeen lähetys
 js/link-generator.js  Ylläpidon työkalu: yksittäiset latauslinkit kuvapyyntöihin
@@ -254,6 +259,42 @@ Huom: Netlify tekee funktion jokaisesta `netlify/functions`-kansion
 suorasta tiedostosta. Apukoodit kuuluvat `utils`-kansioon, funktiot
 eivät — ja funktion tiedostonimi kirjoitetaan pienillä kirjaimilla,
 koska ohjaukset kutsuvat sitä nimellä.
+
+---
+
+## Tarinat
+
+Tarinat luetaan tiedostosta `tarinat.json`. Sivut eivät vaadi muutoksia,
+kun lisäät uuden tarinan.
+
+- `tag` on tarinan osoite. Älä muuta sitä julkaisun jälkeen.
+- `julkaistu` tyhjänä tarkoittaa luonnosta. Luonnos näkyy vain branchin
+  esikatseluosoitteessa. Kun kenttään lisätään päivä (`"2027-01-15"`),
+  tarina tulee sivustolle. Repo on julkinen, joten luonnoksen teksti on
+  silti luettavissa GitHubissa.
+- `paivitetty` näytetään, jos se on julkaisupäivää myöhempi.
+- `linkki` tekee painikkeen otsikon alle, jos `osoite` on täytetty.
+- `layout` on `lehtijuttu` (yksi pitkä teksti) tai `kuvatarina` (kuva ja
+  teksti luvuittain). Luku ilman tekstiä ei näy sivustolla, paitsi jos sen
+  `tyyppi` on `kollaasi`.
+
+`teksti` on lista kappaleita:
+
+```json
+"teksti": [
+  "Tavallinen kappale, jossa on **lihavointia** ja *kursiivia*.",
+  "## Väliotsikko",
+  "> Nostolause",
+  "![Kuvateksti](laukku)",
+  "Linkki kirjoitetaan [näin](https://galleria.kohoraa.fi)."
+],
+"kuvat": {
+  "laukku": { "kuva": { "public_id": "abc123", "format": "jpg" }, "alt": "Kameralaukku" }
+}
+```
+
+`kuva` voi olla Cloudinary-kuva kuten yllä tai polku, esimerkiksi
+`"assets/tarinat/kuva.webp"`.
 
 ---
 
