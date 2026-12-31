@@ -1,0 +1,138 @@
+[
+  {
+    "tag": "wrapped-2026",
+    "layout": "kuvatarina",
+    "aihe": "Kulissien takaa",
+    "otsikko": "Kohoraa Wrapped 2026",
+    "ingressi": "Syksyn 2026 räpsyt kenttien laidalta Wrapped-muodossa: mitä galleriassa tapahtui ja mitä lukujen taakse jäi. Alkuperäinen Kohoraa Wrapped [Instagram-kela](https://www.instagram.com/kohoraa/reel/DhNbns5BAYK/) oli tehty todella nopeaksi - tässä sama hitaasti ja pitemmin selityksin.",
+    "julkaistu": "2026-12-31",
+    "paivitetty": "",
+    "linkki": {
+      "teksti": "Katso reel Instagramissa",
+      "osoite": "https://www.instagram.com/kohoraa/reel/DhNbns5BAYK/"
+    },
+    "kansi": {
+      "kuva": "assets/tarinat/wrapped-2026/intro.webp",
+      "alt": "Kohoraa Wrapped 2026, syksy 2026 kenttien laidalta."
+    },
+    "luvut": [
+      {
+        "id": "kavijat",
+        "otsikko": "Kävijät",
+        "kuva": "assets/tarinat/wrapped-2026/kavijat.webp",
+        "alt": "Galleriaan saavuttiin 669 kertaa ja sivuja selattiin 1 175 kertaa."
+      },
+      {
+        "id": "kuvat",
+        "otsikko": "Kuvat",
+        "kuva": "assets/tarinat/wrapped-2026/kuvat.webp",
+        "alt": "Galleriaan julkaistiin 803 kuvaa 17 ottelusta ja yhdestä treenistä. Kolme lajia, yhdeksän kenttää ja hallia."
+      },
+      {
+        "id": "jaakiekko",
+        "otsikko": "Jääkiekko",
+        "tyyppi": "kollaasi",
+        "kuva": "assets/tarinat/wrapped-2026/jaakiekko.webp",
+        "alt": "Jääkiekkokollaasi: 334 kuvaa, 9 galleriaa."
+      },
+      {
+        "id": "data",
+        "otsikko": "Data",
+        "kuva": "assets/tarinat/wrapped-2026/data.webp",
+        "alt": "Galleria toimitti ruuduillenne 6,3 Gt kuvia. Yli 200 000 kuvaa latautui, keskimäärin vain 32 kt kappale."
+      },
+      {
+        "id": "katsotuin-galleria",
+        "otsikko": "Katsotuin galleria",
+        "kuva": "assets/tarinat/wrapped-2026/katsotuin-galleria.webp",
+        "alt": "Vuoden katsotuin galleria: OrPo/Oriveden lukio – LPK/OS 24.10., 57 kuvaa avattu."
+      },
+      {
+        "id": "lajien-kisa",
+        "otsikko": "Lajien kisa",
+        "kuva": "assets/tarinat/wrapped-2026/lajien-kisa.webp",
+        "alt": "Suosio ottelua kohden: lentopallo 100, jääkiekko 27, jalkapallo 15."
+      },
+      {
+        "id": "jalkapallo",
+        "otsikko": "Jalkapallo",
+        "tyyppi": "kollaasi",
+        "kuva": "assets/tarinat/wrapped-2026/jalkapallo.webp",
+        "alt": "Jalkapallokollaasi: 265 kuvaa, 7 ottelua."
+      },
+      {
+        "id": "suosituin-paiva",
+        "otsikko": "Suosituin päivä",
+        "kuva": "assets/tarinat/wrapped-2026/suosituin-paiva.webp",
+        "alt": "Syksyn suosituin päivä oli 20.12., 159 käyntiä. Syyllinen: Rantaperkiön Isku – Jankko (19.12.)."
+      },
+      {
+        "id": "milloin-katsotte",
+        "otsikko": "Milloin katsotte",
+        "kuva": "assets/tarinat/wrapped-2026/milloin-katsotte.webp",
+        "alt": "93 % käynneistä tehtiin puhelimella. Suosituin kellonaika oli klo 21."
+      },
+      {
+        "id": "tahti",
+        "otsikko": "Tahti ja yökyöpelit",
+        "kuva": "assets/tarinat/wrapped-2026/tahti.webp",
+        "alt": "Kuvat julki samana iltana 13 ottelusta 17:stä. 59 käyntiä keskiyön ja klo 3 välillä."
+      },
+      {
+        "id": "robotit",
+        "otsikko": "Robotit ja tekoäly",
+        "kuva": "assets/tarinat/wrapped-2026/robotit.webp",
+        "alt": "Noin 87 % palvelimen sivulatauksista oli robotteja ja hakukoneita. Sivusto on vibekoodattu Clauden kanssa."
+      },
+      {
+        "id": "mista-tulitte",
+        "otsikko": "Mistä tulitte",
+        "kuva": "assets/tarinat/wrapped-2026/mista-tulitte.webp",
+        "alt": "62 % tuli suoraan jaetusta linkistä, 27 % Instagramista, 8 % Facebookista ja 2 % Googlesta."
+      },
+      {
+        "id": "lentopallo",
+        "otsikko": "Lentopallo",
+        "tyyppi": "kollaasi",
+        "kuva": "assets/tarinat/wrapped-2026/lentopallo.webp",
+        "alt": "Lentopallokollaasi: 204 kuvaa, 2 ottelua."
+      },
+      {
+        "id": "kulissien-takana",
+        "otsikko": "Kulissien takana",
+        "kuva": "assets/tarinat/wrapped-2026/kulissien-takana.webp",
+        "alt": "39 455 otosta kamerassa, joista 1/49 pääsi galleriaan. 2 669 minuuttia kuvankäsittelyä."
+      },
+      {
+        "id": "kiitos",
+        "otsikko": "Kiitos",
+        "kuva": "assets/tarinat/wrapped-2026/kiitos.webp",
+        "alt": "Kiitos, kun katsoitte! Nähdään kenttien laidalla 2027."
+      }
+    ]
+  },
+  {
+    "tag": "vibekoodaus",
+    "layout": "lehtijuttu",
+    "aihe": "Sivuston tarina",
+    "otsikko": "”Vois kyllä treenata vibekoodausta”",
+    "ingressi": "Halusin kuvilleni paikan, joka on oman näköinen. Tein sen tekoälyn kanssa, ja vaikein osuus oli se, jonka piti olla helpoin.",
+    "julkaistu": "2026-12-31",
+    "paivitetty": "",
+    "kuvat": {
+      "logo": {
+        "kuva": "assets/tarinat/vibekoodaus/logon-vaiheet.webp",
+        "alt": "Logon neljä vaihetta: käsin piirretty punavalkoinen koho aallokossa, kaksi epäonnistunutta keltaista versiota ja valmis pyöreä logo."
+      }
+    }
+  },
+  {
+    "tag": "kalusto",
+    "layout": "lehtijuttu",
+    "aihe": "Kalusto",
+    "otsikko": "Mitä kameralaukussa on",
+    "ingressi": "",
+    "julkaistu": "",
+    "paivitetty": ""
+  }
+]

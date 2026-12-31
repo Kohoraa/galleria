@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Tarina – Kohoraa</title>
+<meta name="description" content="Juttuja kameran takaa." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://res.cloudinary.com" crossorigin />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Inter:wght@400;500&family=JetBrains+Mono:wght@400;500&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="css/style.css" />
+<link rel="stylesheet" href="css/tarinat.css" />
+<link rel="icon" href="assets/logo.png" />
+<link rel="apple-touch-icon" href="assets/logo.png" />
+<link rel="manifest" href="manifest.json" />
+<meta name="apple-mobile-web-app-title" content="Kohoraa" />
+<meta name="theme-color" content="#121212" />
+<!-- Open Graph: linkin esikatselukortti WhatsAppissa, Facebookissa ym. -->
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Kohoraa" />
+<meta property="og:locale" content="fi_FI" />
+<meta property="og:title" content="Tarina – Kohoraa" />
+<meta property="og:description" content="Juttuja kameran takaa." />
+<meta property="og:image" content="https://galleria.kohoraa.fi/assets/tarinat/jakokuva.jpg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta name="twitter:card" content="summary_large_image" />
+<!-- Cloudflare Web Analytics -->
+<script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6d0e22a68e2b4be1bbe468d6cb88c8cf"}'></script>
+<!-- End Cloudflare Web Analytics -->
+<script data-goatcounter="https://kohoraa.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<body>
+
+<div class="top-bar"></div>
+
+<header class="site-nav">
+  <a class="nav-brand" href="/">
+    <img src="assets/logo.png" alt="Kohoraa" class="team-mark-small" />
+    <span class="brand-word">Kohoraa</span>
+  </a>
+</header>
+
+<div class="ottelu-nav-sticky">
+  <nav class="sticky-page-nav">
+    <a href="/">Etusivu</a>
+    <a href="ottelut.html">Ottelut</a>
+    <a href="tarinat.html" aria-current="true">Tarinat</a>
+    <a href="yhteydenotto.html">Yhteydenotto</a>
+  </nav>
+</div>
+
+<main id="tarina"><p class="loading-state tila">Ladataan…</p></main>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Kortti isona">
+  <button class="lightbox-close" id="lb-close" aria-label="Sulje">✕</button>
+  <button class="lightbox-prev" id="lb-prev" aria-label="Edellinen kortti">‹</button>
+  <img id="lb-img" alt="" />
+  <button class="lightbox-next" id="lb-next" aria-label="Seuraava kortti">›</button>
+</div>
+
+<footer class="site-footer">
+  <div class="club-strip">
+    <span class="club-strip-label">Kuvaan ehtiessäni näitä seuroja:</span>
+    <img src="assets/logo-jaakiekko.png" alt="Fortuna Orivesi" />
+    <img src="assets/logo-tuisku.png" alt="Tuisku Orivesi" />
+    <img src="assets/logo-lentopallo.png" alt="OrPo Orivesi">
+  </div>
+  <p>© Kohoraa <span id="copyright-year"></span>. Kuvat ovat tekijänoikeuden alaisia. Jos haluat käyttöösi täysikokoisia alkuperäiskuvia tai haluat kuvia poistettavan sivuilta: <a href="yhteydenotto.html">ota yhteyttä</a>.</p>
+</footer>
+
+<script src="js/config.js"></script>
+<script src="js/tarinat.js"></script>
+<script>document.getElementById("copyright-year").textContent = new Date().getFullYear();</script>
+</body>
+</html>
