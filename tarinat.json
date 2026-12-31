@@ -130,11 +130,38 @@
     "tag": "vibekoodaus",
     "layout": "lehtijuttu",
     "aihe": "Sivuston tarina",
-    "otsikko": "Miten tämä sivusto syntyi",
-    "ingressi": "",
+    "otsikko": "”Vois kyllä treenata vibekoodausta”",
+    "ingressi": "Halusin kuvilleni paikan, joka on oman näköinen. Tein sen tekoälyn kanssa, ja vaikein osuus oli se, jonka piti olla helpoin.",
     "julkaistu": "",
     "paivitetty": "",
-    "teksti": []
+    "teksti": [
+      "Kuukausimaksu ja vähän jäykkä ulkoasu. Siinä syyt, miksi aloin miettiä vaihtoehtoa aiemmin käyttämälleni kuvat.fi-palvelulle. Pelkkä Instagram olisi ollut helppo ratkaisu, mutta sinne ei mahdu tarinoita.",
+      "Elokuun lopussa kysyin Claudelta, pitäisikö ottaa jokin valmis palvelu vai tehdä sivusto itse. Vastasin sitten omaan kysymykseeni: ”Vois kyllä treenata vibekoodausta.”",
+      "Vibekoodaus tarkoittaa, että kerron tavallisella suomella, mitä haluan, ja tekoäly kirjoittaa koodin. Minä kokeilen, kommentoin ja vien muutokset GitHubiin. Samalla oppii käyttämään molempia, ja pidän sitä kokemusta vähintään yhtä arvokkaana kuin valmista sivustoa.",
+      "## Sata muutosta kahdessa päivässä",
+      "Ensimmäinen versio oli GitHubissa 26. elokuuta. Kirjautuminen kaatui saman tien Googlen virheilmoitukseen. Kun se saatiin kuntoon, vauhti kasvoi: elokuun 28. ja 29. päivänä tallensin sata muutosta. Syntyivät etusivu, yhteydenottolomake, vesileimat ja kuvien selaus.",
+      "Arvioin alussa, että kuvaan kaudessa kymmenen peliä ja julkaisen kustakin 10–30 kuvaa. Pelkästään syksyn aikana galleriaan kertyi 17 ottelua ja 803 kuvaa.",
+      "## Koho aallokossa",
+      "Luulisi, että hankalinta olisi kirjautuminen, tietoturva tai kuvien käsittely. Ei ollut. Hankalinta oli logo.",
+      "Logossa on ongenkoho aallokossa, ja se tulee nimestäni. Sukunimeni on Koho, ja kun perään laittaa etunimieni alkukirjaimet R, A ja A, saadaan Kohoraa.",
+      "Lähtökohtana oli käsin piirretty luonnos: soikio, tikku ja aaltoviiva. Yksinkertaisempaa kuviota on vaikea keksiä, ja silti sen hiominen tekoälyn kanssa oli todella turhauttavaa. Pyysin kääntämään aaltoa, ja aalto lakkasi olemasta aalto. Osa korjauksista oli ihan päättömiä.",
+      "![Luonnoksesta logoksi. Kaksi keskimmäistä vaihetta on piirretty jälkikäteen uudelleen alkuperäisellä koodilla.](logo)",
+      "Valmista tuli lopulta kierros kierrokselta: paksumpi viiva, loivempi kulma, aalto hiukan ylemmäs. Kun palaset viimein osuivat kohdalleen, kirjoitin Claudelle:",
+      "> ”No nyt sopii!!! Olipa se haaste!”",
+      "## Tekoälyn puheenvuoro",
+      "*Claude kommentoi:* Syytös on aiheellinen. Piirsin logon koodina, siis koordinaatteina ja kulmina. Risto näki yhdellä silmäyksellä, että aalto oli väärin. Minä jouduin päättelemään saman numeroista, ja välillä päättelin pieleen. Kirjautumisen voi testata: se joko toimii tai ei. Hyvän näköiselle aallolle ei ole samanlaista testiä.",
+      "## Muutto omaan osoitteeseen",
+      "Kuukausimaksua pakoon lähtiessäni päädyin ensin maksamaan toista. Sivuston julkaisualusta Netlify maksoi yhdeksän dollaria kuussa. Joulukuussa sivusto muutti Cloudflareen, maksu jäi pois ja galleria sai oman osoitteen, galleria.kohoraa.fi.",
+      "## Mitä seuraavaksi",
+      "Haluan, että sivusto ja Instagram toimivat näppärästi yhdessä. Se on vielä vähän työn alla. Tämän tarinaosion myötä käyttöön tulivat linkit, jotka vievät suoraan oikeaan kohtaan sivua, ja niistä on apua julkaisujen teossa. Seuraavaksi pitäisi keksiä, miten galleriaan jo ladatuista kuvista voisi valita useamman ja tehdä niistä suoraan monikuvaisen Instagram-julkaisun.",
+      "Jos mietit samaa itse: oman näköisen sivuston rakentaminen ei ole tekoälyn kanssa kummoinenkaan tehtävä. Suosittelen, jos pelkkä Instagram ei tarjoa riittävän laveaa alustaa. Logon kanssa kannattaa varata aikaa."
+    ],
+    "kuvat": {
+      "logo": {
+        "kuva": "assets/tarinat/vibekoodaus/logon-vaiheet.webp",
+        "alt": "Logon neljä vaihetta: käsin piirretty punavalkoinen koho aallokossa, kaksi epäonnistunutta keltaista versiota ja valmis pyöreä logo."
+      }
+    }
   },
   {
     "tag": "kalusto",
